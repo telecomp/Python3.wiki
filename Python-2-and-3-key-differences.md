@@ -69,6 +69,7 @@ Python 3 evaluates 3 / 2 as 1.5 by default, which is more intuitive for new prog
 Python 2 requires you to mark a string with a u if you want to store it as Unicode.
 
 Python 3 stores strings as Unicode, by default. We have Unicode (utf-8) strings, and 2 byte classes: byte and byte arrays.
+
 ## xrange() Function Removed
 In Python 2 range() returns a list, and xrange() returns an object that will only generate the items in the range when needed, saving memory.
 
