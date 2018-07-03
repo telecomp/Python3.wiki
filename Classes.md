@@ -328,3 +328,15 @@ class Child(Parent): # define child class
 
 c = Child()          # instance of child
 c.myMethod()         # child calls overridden method
+```
+When the above code is executed, it produces the following result:
+```
+Calling child method
+```
+### Overloading Operators
+
+**References and more usable links:**  
+[https://docs.python.org/2/tutorial/classes.html](https://docs.python.org/2/tutorial/classes.html)  
+[https://docs.python.org/3/tutorial/classes.html](https://docs.python.org/3/tutorial/classes.html)  
+[http://python-textbok.readthedocs.io/en/1.0/Classes.html](http://python-textbok.readthedocs.io/en/1.0/Classes.html)  
+[http://python-textbok.readthedocs.io/en/1.0/Object_Oriented_Programming.html](http://python-textbok.readthedocs.io/en/1.0/Object_Oriented_Programming.html)  
