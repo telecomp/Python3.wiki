@@ -384,4 +384,4 @@ Vector(7,8)
 [http://python-textbok.readthedocs.io/en/1.0/Classes.html](http://python-textbok.readthedocs.io/en/1.0/Classes.html)  
 [http://python-textbok.readthedocs.io/en/1.0/Object_Oriented_Programming.html](http://python-textbok.readthedocs.io/en/1.0/Object_Oriented_Programming.html)  
 
-[Contact with admin](https://www.instagram.com/farrokh_karimi/)
+[Contact with me](https://www.instagram.com/farrokh_karimi/)
