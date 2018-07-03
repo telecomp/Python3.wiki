@@ -129,7 +129,7 @@ emp1.displayEmployee()
 emp2.displayEmployee()
 print ("Total Employee %d" % Employee.empCount)
 ```
-When the above code is executed, it produces the following result:
+Output:
 ```
 Name :  Zara ,Salary:  2000
 Name :  Manni ,Salary:  5000
@@ -187,7 +187,7 @@ print ("Employee.__module__:", Employee.__module__)
 print ("Employee.__bases__:", Employee.__bases__)
 print ("Employee.__dict__:", Employee.__dict__ )
 ```
-When the above code is executed, it produces the following result:
+Output:
 ```
 Employee.__doc__: Common base class for all employees
 Employee.__name__: Employee
@@ -242,7 +242,7 @@ del pt1
 del pt2
 del pt3
 ```
-When the above code is executed, it produces the following result:
+Output:
 ```
 3083401324 3083401324 3083401324
 Point destroyed
@@ -291,7 +291,7 @@ c.parentMethod()     # calls parent's method
 c.setAttr(200)       # again call parent's method
 c.getAttr()          # again call parent's method
 ```
-When the above code is executed, it produces the following result:
+Output:
 ```
 Calling child constructor
 Calling child method
@@ -329,11 +329,54 @@ class Child(Parent): # define child class
 c = Child()          # instance of child
 c.myMethod()         # child calls overridden method
 ```
-When the above code is executed, it produces the following result:
+Output:
 ```
 Calling child method
 ```
+### Base Overloading Methods
+The following list represents some generic functionality that you can override in your own classes:
+* `__init__ ( self [,args...] )`:
+Constructor (with any optional arguments).
+**Ex**: obj = className(args)
+* `__del__( self )`:
+Destructor, deletes an object.
+**Ex**: del obj
+* `repr__( self )`:
+Evaluatable string representation.
+**Ex**: repr(obj)
+* `__str__( self )`:
+Printable string representation.
+**Ex**: str(obj)
+* `__cmp__ ( self, x )`:
+Object comparison.
+**Ex**: cmp(obj, x)
+
 ### Overloading Operators
+Suppose you have created a Vector class to represent two-dimensional vectors. What happens when you use the plus operator to add them? Most likely Python will yell at you.
+
+You could, however, define the `__add__` method in your class to perform vector addition and then the plus operator would behave as per expectation:
+```python
+#!/usr/bin/python3
+
+class Vector:
+   def __init__(self, a, b):
+      self.a = a
+      self.b = b
+
+   def __str__(self):
+      return 'Vector (%d, %d)' % (self.a, self.b)
+   
+   def __add__(self,other):
+      return Vector(self.a + other.a, self.b + other.b)
+
+v1 = Vector(2,10)
+v2 = Vector(5,-2)
+print (v1 + v2)
+```
+Output:
+```
+Vector(7,8)
+```
 
 **References and more usable links:**  
 [https://docs.python.org/2/tutorial/classes.html](https://docs.python.org/2/tutorial/classes.html)  
