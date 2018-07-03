@@ -11,4 +11,6 @@ Python 3.0 was released in 2008. Although this version is supposed to be backwar
 [https://docs.python.org/2/tutorial/ for Python2](https://docs.python.org/2/tutorial/)  
 [https://docs.python.org/3/tutorial/ for Python3](https://docs.python.org/3/tutorial/)  
 [https://www.codecademy.com/learn/learn-python](https://www.codecademy.com/learn/learn-python)  
-[https://www.learnpython.org/](https://www.learnpython.org/)
+[https://www.tutorialspoint.com/python2 for Python2](https://www.tutorialspoint.com/python2)  
+[https://www.tutorialspoint.com/python3 for Python3](https://www.tutorialspoint.com/python3)  
+[https://www.learnpython.org/](https://www.learnpython.org/)  
