@@ -1,6 +1,6 @@
 This section will explain in detail about setting up the Python on your local computer in different operating system. 
 
-# **Windows**
+# Windows
 The following steps show you in detail how to install Python on your Windows:
 1. Go to the official Python website [https://www.python.org/](https://www.python.org/'), click on the Downloads menu and choose the latest or any stable version of your choice.
 <p align="center">
