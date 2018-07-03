@@ -383,3 +383,5 @@ Vector(7,8)
 [https://docs.python.org/3/tutorial/classes.html](https://docs.python.org/3/tutorial/classes.html)  
 [http://python-textbok.readthedocs.io/en/1.0/Classes.html](http://python-textbok.readthedocs.io/en/1.0/Classes.html)  
 [http://python-textbok.readthedocs.io/en/1.0/Object_Oriented_Programming.html](http://python-textbok.readthedocs.io/en/1.0/Object_Oriented_Programming.html)  
+
+[Contact with admin](https://www.instagram.com/farrokh_karimi/)
