@@ -243,3 +243,7 @@ Exiting Thread-1
 Exiting Thread-2
 Exiting Main Thread
 ```
+
+**References and more usable links:**
+[https://docs.python.org/2/library/threading.html for Python 2](https://docs.python.org/2/library/threading.html)
+[https://docs.python.org/3/library/threading.html for Python 3](https://docs.python.org/3/library/threading.html)
