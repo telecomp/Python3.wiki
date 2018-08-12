@@ -9,6 +9,7 @@ A thread has a beginning, an execution sequence, and a conclusion. It has an ins
 There are two different kind of threads:
 1. kernel thread
 1. user thread
+
 Kernel Threads are a part of the operating system, while the User-space threads are not implemented in the kernel.
 
 There are several modules which support the usage of threads in Python. The best module is `threading`. The newer threading module provides much more powerful, high-level support for threads than the other modules.
@@ -34,6 +35,7 @@ To implement a new thread using the threading module, you have to do the followi
 * Then, override the `run(self [,args])` method to implement what the thread should do when started.
 
 Once you have created the new `Thread` subclass, you can create an instance of it and then start a new thread by invoking the `start()`, which in turn calls the `run()` method.
+
 ```python
 #!/usr/bin/python3
 
@@ -49,7 +51,7 @@ class myThread (threading.Thread):
       self.name = name
       self.counter = counter
    def run(self):
-      print ("\nStarting " + self.name)
+      print ("Starting " + self.name)
       print_time(self.name, self.counter, 5)
       print ("Exiting " + self.name)
 
@@ -72,21 +74,23 @@ thread1.join()
 thread2.join()
 print ("Exiting Main Thread")
 ```
+
 Output:
+
 ```
 Starting Thread-1
 Starting Thread-2
-Thread-1: Fri Feb 19 10:00:21 2016
-Thread-2: Fri Feb 19 10:00:22 2016
-Thread-1: Fri Feb 19 10:00:22 2016
-Thread-1: Fri Feb 19 10:00:23 2016
-Thread-2: Fri Feb 19 10:00:24 2016
-Thread-1: Fri Feb 19 10:00:24 2016
-Thread-1: Fri Feb 19 10:00:25 2016
+Thread-1: Sun Aug 12 22:48:12 2018
+Thread-2: Sun Aug 12 22:48:13 2018
+Thread-1: Sun Aug 12 22:48:13 2018
+Thread-1: Sun Aug 12 22:48:14 2018
+Thread-2: Sun Aug 12 22:48:15 2018
+Thread-1: Sun Aug 12 22:48:15 2018
+Thread-1: Sun Aug 12 22:48:16 2018
 Exiting Thread-1
-Thread-2: Fri Feb 19 10:00:26 2016
-Thread-2: Fri Feb 19 10:00:28 2016
-Thread-2: Fri Feb 19 10:00:30 2016
+Thread-2: Sun Aug 12 22:48:17 2018
+Thread-2: Sun Aug 12 22:48:19 2018
+Thread-2: Sun Aug 12 22:48:21 2018
 Exiting Thread-2
 Exiting Main Thread
 ```
@@ -99,6 +103,7 @@ The `acquire(blocking)` method of the new lock object is used to force the threa
 If blocking is set to 0, the thread returns immediately with a 0 value if the lock cannot be acquired and with a 1 if the lock was acquired. If blocking is set to 1, the thread blocks and wait for the lock to be released.
 
 The `release()` method of the new lock object is used to release the lock when it is no longer required.
+
 ```python
 #!/usr/bin/python3
 
@@ -145,16 +150,18 @@ for t in threads:
    t.join()
 print ("Exiting Main Thread")
 ```
+
 Output:
+
 ```
 Starting Thread-1
 Starting Thread-2
-Thread-1: Fri Feb 19 10:04:14 2016
-Thread-1: Fri Feb 19 10:04:15 2016
-Thread-1: Fri Feb 19 10:04:16 2016
-Thread-2: Fri Feb 19 10:04:18 2016
-Thread-2: Fri Feb 19 10:04:20 2016
-Thread-2: Fri Feb 19 10:04:22 2016
+Thread-1: Sun Aug 12 23:10:11 2018
+Thread-1: Sun Aug 12 23:10:12 2018
+Thread-1: Sun Aug 12 23:10:13 2018
+Thread-2: Sun Aug 12 23:10:15 2018
+Thread-2: Sun Aug 12 23:10:17 2018
+Thread-2: Sun Aug 12 23:10:19 2018
 Exiting Main Thread
 ```
 
@@ -165,6 +172,7 @@ The `Queue` module allows you to create a new queue object that can hold a speci
 * `qsize()`: The qsize() returns the number of items that are currently in the queue.
 * `empty()`: The empty( ) returns True if queue is empty; otherwise, False.
 * `full()`: the full() returns True if queue is full; otherwise, False.
+
 ```python
 #!/usr/bin/python3
 
@@ -228,7 +236,9 @@ for t in threads:
    t.join()
 print ("Exiting Main Thread")
 ```
+
 Output:
+
 ```
 Starting Thread-1
 Starting Thread-2
