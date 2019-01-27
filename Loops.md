@@ -241,4 +241,4 @@ Current Letter : n
 Good bye!
 ```
 
-[[Next Page]](https://github.com/telecomp/Python3/Date-&-Time "Date & Time")
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Date-&-Time "Date & Time")
