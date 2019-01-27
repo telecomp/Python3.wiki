@@ -1,4 +1,4 @@
-[[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")
+[[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")  
 [[Previous Page]](https://github.com/telecomp/Python3/wiki/Exceptions "Exceptions")
 
 Python has been an object-oriented language since the time it existed. Due to this, creating and using classes and objects are downright easy. This chapter helps you become an expert in using Python's object-oriented programming support.
