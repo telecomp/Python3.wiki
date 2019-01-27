@@ -6,4 +6,4 @@ Python is a high-level, interpreted, interactive and object-oriented scripting l
 * **Python is Interactive:** You can actually sit at a Python prompt and interact with the interpreter directly to write your programs.
 * **Python is Object-Oriented:** Python supports Object-Oriented style or technique of programming that encapsulates code within objects.
 
-[[Next Page]](https://github.com/telecomp/Python3/wiki/installation "Installation")
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Python-3-vs.-2 "Python 3 vs. 2")
