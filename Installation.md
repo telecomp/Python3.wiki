@@ -1,5 +1,5 @@
 [[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")  
-[[Previous Page]](https://github.com/telecomp/Python3/wiki/Overview "Overview")
+[[Previous Page]](https://github.com/telecomp/Python3/wiki/Python-3-vs.-2 "Python 3 vs. 2")
 
 Python is available for Windows, Mac OS and most of the flavors of Linux operating system. The most up-to-date and current source code, binaries, documentation, news, etc., is available on the official website of [Python](https://www.python.org/).
 
