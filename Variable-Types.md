@@ -1,3 +1,4 @@
+[[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")  
 [[Previous Page]](https://github.com/telecomp/Python3/wiki/Syntax "Syntax")
 
 Variables are nothing but reserved memory locations to store values. It means that when you create a variable, you reserve some space in the memory.
