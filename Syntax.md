@@ -1,3 +1,4 @@
+[[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")  
 [[Previous Page]](https://github.com/telecomp/Python3/wiki/Installation "Installation")
 
 Let us execute the programs in different modes of programming.
