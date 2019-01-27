@@ -98,4 +98,4 @@ The semicolon ( ; ) allows multiple statements on a single line given that no st
 import sys; x = 'foo'; sys.stdout.write(x + '\n')
 ```
 
-[[Next Page]](https://github.com/telecomp/Python3/wiki/Variable_Types)
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Variable-Types)
