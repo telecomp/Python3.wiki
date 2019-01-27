@@ -1,5 +1,5 @@
 [[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")  
-[[Previous Page]](https://github.com/telecomp/Python3/Functions "Functions")
+[[Previous Page]](https://github.com/telecomp/Python3/wiki/Functions "Functions")
 
 This chapter covers all the basic I/O functions available in Python 3. For more functions, please refer to the standard Python documentation.
 
