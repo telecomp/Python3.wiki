@@ -1,4 +1,4 @@
-[[Previous Page]](https://github.com/telecomp/Python3/wiki/Overview)
+[[Previous Page]](https://github.com/telecomp/Python3/wiki/Overview "Overview")
 
 Python is available for Windows, Mac OS and most of the flavors of Linux operating system. The most up-to-date and current source code, binaries, documentation, news, etc., is available on the official website of [Python](https://www.python.org/).
 
@@ -24,4 +24,4 @@ An Integrated Development Environment is a text editor geared towards software d
 # Running
 There are many different ways to start Python. You can start Python from Unix, DOS, or any other system that provides you a command-line interpreter or a shell window. Enter python on the command line and start coding right away in the interactive interpreter. Remember that to running Python in a terminal, the Python path must be added to the system path.
 
-[[Next Page]](https://github.com/telecomp/Python3/wiki/Syntax)
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Syntax "Syntax")
