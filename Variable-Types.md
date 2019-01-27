@@ -1,4 +1,4 @@
-[[Previous Page]](https://github.com/telecomp/Python3/wiki/Syntax)
+[[Previous Page]](https://github.com/telecomp/Python3/wiki/Syntax "Syntax")
 
 Variables are nothing but reserved memory locations to store values. It means that when you create a variable, you reserve some space in the memory.
 
@@ -208,4 +208,4 @@ hex(x) # Converts an integer to a hexadecimal string.
 oct(x) # Converts an integer to an octal string.
 ```
 
-[[Next Page]](https://github.com/telecomp/Python3/wiki/Operators)
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Operators "Operators")
