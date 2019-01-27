@@ -1,3 +1,4 @@
+[[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")  
 [[Previous Page]](https://github.com/telecomp/Python3/wiki/Operators "Operators")
 
 Decision-making is the anticipation of conditions occurring during the execution of a program and specified actions taken according to the conditions.
