@@ -1,4 +1,4 @@
-[[Previous Page]](https://github.com/telecomp/Python3/wiki/Variable-Types)
+[[Previous Page]](https://github.com/telecomp/Python3/wiki/Variable-Types "Variable Types")
 
 Operators are the constructs, which can manipulate the value of operands. Consider the expression 4 + 5 = 9. Here, 4 and 5 are called the operands and + is called the operator.
 
@@ -286,4 +286,4 @@ Line 4 a= 20 : 1594701888 b= 30 : 1594702048
 Line 5 - a and b do not have same identity
 ```
 
-[[Next Page]](https://github.com/telecomp/Python3/wiki/Decision-Making)
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Decision-Making "Decision Making")
