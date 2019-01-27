@@ -1,3 +1,6 @@
+[[Home Page]](https://github.com/telecomp/Python3/wiki "Home Page")
+[[Previous Page]](https://github.com/telecomp/Python3/wiki/Overview "Overview")
+
 Python 3.x introduced some Python 2-incompatible keywords and features that can be imported via the in-built __future__ module in Python 2. It is recommended to use __future__ imports, if you are planning Python 3.x support for your Python 2.x code.
 
 For example, if we want Python 3.x's integer division behavior in Python 2, add the following import statement.
@@ -96,4 +99,4 @@ next(my_generator) #allowed in Python 2 and Python 3
 my_generator.next() #allowed in Python 2. raises AttributeError in Python 3
 ```
 
-**Note:** For more information [Click here](http://sebastianraschka.com/Articles/2014_python_2_3_key_diff.html).
+[[Next Page]](https://github.com/telecomp/Python3/wiki/Installation "Installation")
