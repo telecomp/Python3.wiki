@@ -1,4 +1,4 @@
-[[Home Page]](https://github.com/telecomp/Python3/wiki "Home") 
+[[Home Page]](https://github.com/telecomp/Python3/wiki "Home")  
 [[Previous Page]](https://github.com/telecomp/Python3/wiki/Loops "Loops")
 
 A Python program can handle date and time in several ways. Converting between date formats is a common chore for computers. Python's time and calendar modules help track dates and times.
